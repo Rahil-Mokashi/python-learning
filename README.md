@@ -10,3 +10,5 @@ My Python practice work, kept in one place. These are learning projects, not pro
 | [04-intermediate-plus](04-intermediate-plus) | Larger projects: quiz app, SMS rain alert, stock news alert, water tracker, workout tracker |
 
 Each folder is the contents of one of my earlier repos (Python-Mini-Projects, Python-Games, Python-Intermediate, Python-Intermediate-Plus), merged here. Their commit history stays in the old repos.
+
+> Status: these are learning projects and are not actively maintained. My current work is in the pinned repositories on my profile.
